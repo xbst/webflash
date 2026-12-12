@@ -39,7 +39,7 @@ To embed the cards in an MkDocs or Zensical site, use [md-iframe](https://github
 
 ## Documentation
 
-Coming soon ~~**<https://doctools.isiks.tech/webflash/>**~~
+[WebFlash Docs](https://doctools.isiks.tech/webflash/)
 
 ## US-based PCB Assembly
 
